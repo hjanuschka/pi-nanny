@@ -1,0 +1,17 @@
+# Development files
+.git/
+.github/
+.vscode/
+.DS_Store
+*.log
+node_modules/
+
+# Test and development
+test/
+tests/
+*.test.ts
+*.spec.ts
+
+# Documentation drafts
+NOTES.md
+TODO.md
