@@ -31,7 +31,22 @@ Born from [this Twitter thread](https://x.com/badlogicgames/status/2021521786341
 
 ## Installation
 
-### Global (All Projects)
+### Quick Install (Recommended)
+
+```bash
+# Install from npm (easiest)
+pi install npm:@hjanuschka/pi-nanny
+
+# Or install from git
+pi install git:github.com/hjanuschka/pi-nanny@v1.0.0
+
+# Try without installing
+pi -e npm:@hjanuschka/pi-nanny
+```
+
+### Manual Installation
+
+#### Global (All Projects)
 
 ```bash
 # Copy to extensions directory
@@ -44,18 +59,12 @@ ln -s $(pwd)/pi-nanny.ts ~/.pi/agent/extensions/
 
 The extension will auto-load in all Pi sessions. Use `/reload` to reload after edits.
 
-### Project-Local
+#### Project-Local
 
 ```bash
 # Copy to project extensions
 mkdir -p .pi/extensions
 cp pi-nanny.ts .pi/extensions/
-```
-
-### One-Time Test
-
-```bash
-pi -e ./pi-nanny.ts
 ```
 
 ## Usage

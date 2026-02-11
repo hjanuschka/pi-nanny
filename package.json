@@ -15,14 +15,16 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/hjanuschka/pi-nanny.git"
+    "url": "git+https://github.com/hjanuschka/pi-nanny.git"
   },
   "bugs": {
     "url": "https://github.com/hjanuschka/pi-nanny/issues"
   },
   "homepage": "https://github.com/hjanuschka/pi-nanny#readme",
   "pi": {
-    "extensions": ["pi-nanny.ts"]
+    "extensions": [
+      "pi-nanny.ts"
+    ]
   },
   "peerDependencies": {
     "@mariozechner/pi-coding-agent": "*"
