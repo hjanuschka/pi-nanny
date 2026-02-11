@@ -71,6 +71,24 @@ cp pi-nanny.ts .pi/extensions/
 
 ### Commands
 
+#### `/nanny test [bedtime|hardexit|normal]` - Test Mode
+Simulate different times for testing without waiting until midnight:
+- `bedtime` - Simulate midnight (gentle warnings)
+- `hardexit` - Simulate 1 AM (forced shutdown)
+- `normal` - Switch back to real time
+
+```bash
+/nanny test bedtime   # See bedtime warnings
+/nanny test hardexit  # Trigger shutdown (careful!)
+/nanny test normal    # Back to real time
+```
+
+Can also use CLI flag:
+```bash
+pi -e ./pi-nanny.ts --nanny-test-time=0   # Midnight
+pi -e ./pi-nanny.ts --nanny-test-time=1   # 1 AM
+```
+
 #### `/nanny` - Check Status
 Shows current configuration and bedtime status:
 - Enabled/disabled state

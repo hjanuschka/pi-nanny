@@ -1,6 +1,6 @@
 {
   "name": "@hjanuschka/pi-nanny",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Parental control extension for Pi - helps you go to bed instead of having 47 creative ideas at 3 AM",
   "keywords": [
     "pi-package",
